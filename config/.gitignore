@@ -1,0 +1,3 @@
+# Configuration files
+*.env
+!*.env.template

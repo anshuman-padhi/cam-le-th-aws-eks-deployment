@@ -1,0 +1,26 @@
+# Tethered mode specific files
+config/*.env
+config/my-config.env
+scripts/my-config.env
+scripts/db-config.env
+scripts/ecr-config.env
+scripts/custom-cam-le.env
+
+# AWS/Kubernetes generated files
+*.yaml.bak
+*-bkp.env
+db-init-job.yaml
+eks-cluster-config.yaml
+
+# Sensitive data
+**/*password*
+**/*secret*
+**/*key*.pem
+**/*key*.pk8
+keystores/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
